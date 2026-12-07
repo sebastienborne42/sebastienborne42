@@ -1,14 +1,14 @@
-### Sébastien Borne
+### Oriancy
 
-Founder of **[Oriancy](https://oriancy.com)** · Independent B2B Software Studio · France (EU)
+**Independent Local-First DevSecOps & Compliance Software Studio · Europe**
 
-Building local-first DevSecOps scanners, EU compliance tooling, zero-egress Atlassian Forge apps, and hardened self-hosted automation stacks.
+Focused, verifiable security and compliance tooling built for engineering teams who inspect what they run. Zero uploads, zero hidden telemetry, deterministic evidence.
 
-#### Engineering principles
+#### Engineering guarantees
 
-- **Local-first & zero-egress** — Every scanner runs locally via CLI or directly in the browser (`0` bytes uploaded, `0` signup required, verifiable in DevTools → Network).
-- **Open-core MIT** — Transparent static rule engines with deterministic fixtures and automated GitHub Actions CI on every release.
-- **Audit-grade output** — Native SARIF 2.1.0 for GitHub Code Scanning, SHA-256 verification proofs, strict `Content-Security-Policy` (Grade A+), and zero telemetry.
+- **Local-first & zero-egress** — Every scanner executes locally via CLI or directly in the browser (`0` bytes uploaded, `0` signup required, verifiable in DevTools → Network).
+- **Open-core MIT** — Transparent static rule engines, reproducible fixtures, and automated GitHub Actions CI on every public release.
+- **Audit-grade output** — Native SARIF 2.1.0 for GitHub Code Scanning, SHA-256 verification proofs, strict `Content-Security-Policy` (Grade A+), and `0` runtime telemetry.
 
 #### Open-Core Repositories (MIT)
 
@@ -20,12 +20,12 @@ Building local-first DevSecOps scanners, EU compliance tooling, zero-egress Atla
 | **[leastproof](https://github.com/sebastienborne42/leastproof)** | Local-first AWS IAM & Terraform least-privilege security auditor · **36 rules** (SOC 2 CC6.1 / CIS AWS v5.0) | [![CI](https://github.com/sebastienborne42/leastproof/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastienborne42/leastproof/actions/workflows/ci.yml) | [leastproof.oriancy.com](https://leastproof.oriancy.com) |
 | **[n8n-production-starter](https://github.com/sebastienborne42/n8n-production-starter)** | Hardened self-hosted Docker Compose starter for n8n + PostgreSQL 17 + Redis + Caddy · **0 exposed DB ports** | [![Verify Starter](https://github.com/sebastienborne42/n8n-production-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastienborne42/n8n-production-starter/actions/workflows/ci.yml) | [stackblueprint.oriancy.com](https://stackblueprint.oriancy.com) |
 
-#### Also at Oriancy
+#### Studio Ecosystem
 
-- **Atlassian Forge (`Runs on Atlassian`, 0 egress)** — [FreshGuard](https://freshguard.oriancy.com), [DutyProof](https://dutyproof.oriancy.com), and [IncidentProof](https://incidentproof.oriancy.com).
-- **Sovereign Official-API Compliance Connectors** — Stateless EU/FR KYB, Public Tenders (BOAMP/TED), and 6-jurisdiction Sanctions MCP actors.
-- **Client-side Financial Modeling** — [Ledger & Law](https://ledgerandlaw.oriancy.com) (2026 US tax calculators & offline iOS companion).
+- **Atlassian Forge (`Runs on Atlassian`, 0 egress)** — [FreshGuard](https://freshguard.oriancy.com), [DutyProof](https://dutyproof.oriancy.com), [IncidentProof](https://incidentproof.oriancy.com)
+- **Official-API Sovereign Compliance Connectors** — Stateless EU/FR KYB, Public Tenders (BOAMP/TED), and 6-jurisdiction Sanctions MCP actors
+- **Client-Side Financial Modeling** — [Ledger & Law](https://ledgerandlaw.oriancy.com) (browser-local 2026 US tax models & offline iOS companion)
 
 ---
 
-**[oriancy.com](https://oriancy.com)** (Hub & Vendor Dossier) · **[Trust & Security Center](https://oriancy.com/security.html)** · **support@oriancy.com**
+**[oriancy.com](https://oriancy.com)** · **[Trust & Security Center](https://oriancy.com/security.html)** · **support@oriancy.com**
