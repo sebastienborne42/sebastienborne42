@@ -1,31 +1,25 @@
-### Oriancy
+### Oriancy (`@sebastienborne42`)
 
-**Independent Local-First DevSecOps & Compliance Software Studio · Europe**
+**Founder at [@oriancy](https://github.com/oriancy) — Independent EU B2B Software Studio · France**
 
-Focused, verifiable security and compliance tooling built for engineering teams who inspect what they run. Zero uploads, zero hidden telemetry, deterministic evidence.
+Building local-first, zero-egress DevSecOps tooling, self-hosted n8n production architectures, Atlassian Forge compliance apps, EU regulatory SaaS (Shopify, HubSpot, Public Tenders) & sovereign MCP servers.
 
-#### Engineering guarantees
+#### Active Public Repositories ([@oriancy](https://github.com/oriancy))
 
-- **Local-first & zero-egress** — Every scanner executes locally via CLI or directly in the browser (`0` bytes uploaded, `0` signup required, verifiable in DevTools → Network).
-- **Open-core MIT** — Transparent static rule engines, reproducible fixtures, and automated GitHub Actions CI on every public release.
-- **Audit-grade output** — Native SARIF 2.1.0 for GitHub Code Scanning, SHA-256 verification proofs, strict `Content-Security-Policy` (Grade A+), and `0` runtime telemetry.
+| Repository | Scope & Verified Coverage | Live Product Hub |
+| :--- | :--- | :--- |
+| **[oriancy/stackguard](https://github.com/oriancy/stackguard)** | Local-first security linter for MCP, n8n, Docker Compose, Caddy & Traefik · **v0.3.3 · 74 AST rules**, SARIF 2.1.0, VS Code / Open VSX & CLI | [stackguard.oriancy.com](https://stackguard.oriancy.com) |
+| **[oriancy/n8n-production-starter](https://github.com/oriancy/n8n-production-starter)** | Hardened self-hosted Docker Compose starter for n8n + PostgreSQL 17 + Redis 7 Queue + Caddy 2 · **0 exposed DB ports** | [stackblueprint.oriancy.com](https://stackblueprint.oriancy.com) |
+| **[oriancy/oriancy-mcp-servers](https://github.com/oriancy/oriancy-mcp-servers)** | **6 Pure-HTTP MCP Servers** on Apify Store: SEC Form D, EU/FR Public Tenders, KYB/VAT, 6-List Sanctions, FR RGE BTP & EU TARIC Customs | [apify.com/oriancy](https://apify.com/oriancy) |
+| **[oriancy/homebrew-tap](https://github.com/oriancy/homebrew-tap)** | Official Homebrew Tap (`brew install oriancy/tap/stackguard`) | [oriancy.com/tools.html](https://oriancy.com/tools.html) |
 
-#### Open-Core Repositories (MIT)
+#### Active Oriancy Ecosystem
 
-| Repository | Scope & Verified Coverage | CI | Product Hub |
-| :--- | :--- | :--- | :--- |
-| **[stackguard](https://github.com/sebastienborne42/stackguard)** | Local-first security linter for MCP, n8n, Docker Compose, Caddy & Traefik · **72 rules**, SARIF 2.1.0 & VS Code extension | [![CI](https://github.com/sebastienborne42/stackguard/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastienborne42/stackguard/actions/workflows/ci.yml) | [stackguard.oriancy.com](https://stackguard.oriancy.com) |
-| **[complyproof](https://github.com/sebastienborne42/complyproof)** | Local-first EU AI Act (Art. 50 / Digital Omnibus 2026), DORA ICT & CycloneDX 1.5 AI-BOM scanner · **55+ AI SDK detectors** & SHA-256 proofs | [![CI](https://github.com/sebastienborne42/complyproof/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastienborne42/complyproof/actions/workflows/ci.yml) | [complyproof.oriancy.com](https://complyproof.oriancy.com) |
-| **[runnerproof](https://github.com/sebastienborne42/runnerproof)** | Local-first GitHub Actions supply-chain security auditor, IOC scanner & SHA auto-pinner · **32 rules** (EU CRA / SOC 2 CC8.1) | [![CI](https://github.com/sebastienborne42/runnerproof/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastienborne42/runnerproof/actions/workflows/ci.yml) | [runnerproof.oriancy.com](https://runnerproof.oriancy.com) |
-| **[leastproof](https://github.com/sebastienborne42/leastproof)** | Local-first AWS IAM & Terraform least-privilege security auditor · **36 rules** (SOC 2 CC6.1 / CIS AWS v5.0) | [![CI](https://github.com/sebastienborne42/leastproof/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastienborne42/leastproof/actions/workflows/ci.yml) | [leastproof.oriancy.com](https://leastproof.oriancy.com) |
-| **[n8n-production-starter](https://github.com/sebastienborne42/n8n-production-starter)** | Hardened self-hosted Docker Compose starter for n8n + PostgreSQL 17 + Redis + Caddy · **0 exposed DB ports** | [![Verify Starter](https://github.com/sebastienborne42/n8n-production-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastienborne42/n8n-production-starter/actions/workflows/ci.yml) | [stackblueprint.oriancy.com](https://stackblueprint.oriancy.com) |
-
-#### Studio Ecosystem
-
-- **Atlassian Forge (`Runs on Atlassian`, 0 egress)** — [FreshGuard](https://freshguard.oriancy.com), [DutyProof](https://dutyproof.oriancy.com), [IncidentProof](https://incidentproof.oriancy.com)
-- **Official-API Sovereign Compliance Connectors** — Stateless EU/FR KYB, Public Tenders (BOAMP/TED), and 6-jurisdiction Sanctions MCP actors
-- **Client-Side Financial Modeling** — [Ledger & Law](https://ledgerandlaw.oriancy.com) (browser-local 2026 US tax models & offline iOS companion)
+- **Atlassian Forge (`Runs on Atlassian`, 0 egress, Marketplace review)** — [DutyProof](https://dutyproof.oriancy.com) · [IncidentProof](https://incidentproof.oriancy.com) · [FreshGuard](https://freshguard.oriancy.com)
+- **EU Compliance & B2B SaaS** — [PackProof EU](https://ppwr.oriancy.com) (Shopify EPR/PPWR) · [ConsignPOS](https://consign.oriancy.com) (Shopify POS) · [CertiVat EU](https://certivat.oriancy.com) (HubSpot VAT/SIRET/BODACC) · [Veille Marchés](https://marches.oriancy.com) (BOAMP/TED) · [AccessProof](https://accessproof.oriancy.com) (Chrome WCAG 2.2 AA / EAA)
+- **Client-Side 2026 US Tax Modeling** — [Ledger & Law](https://ledgerandlaw.oriancy.com) · [iOS App Store](https://apps.apple.com/us/app/id6844470454)
+- **Technical Writing & Video** — [DEV.to (@oriancy)](https://dev.to/oriancy) · [YouTube (@stackblueprint-hq)](https://www.youtube.com/@stackblueprint-hq)
 
 ---
 
-**[oriancy.com](https://oriancy.com)** · **[Trust & Security Center](https://oriancy.com/security.html)** · **support@oriancy.com**
+**[oriancy.com](https://oriancy.com)** · **[Free Tools Hub](https://oriancy.com/tools.html)** · **[Trust & Security Center](https://oriancy.com/security.html)** · `support@oriancy.com`
