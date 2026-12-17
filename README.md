@@ -21,6 +21,7 @@ Building local-first, zero-egress DevSecOps tooling, self-hosted n8n production 
 - **EU Compliance & B2B SaaS** — [PackProof EU](https://ppwr.oriancy.com) (Shopify EPR/PPWR) · [ConsignPOS](https://consign.oriancy.com) (Shopify POS) · [CertiVat EU](https://certivat.oriancy.com) (HubSpot VAT/SIRET/BODACC) · [Veille Marchés](https://marches.oriancy.com) (BOAMP/TED) · [AccessProof](https://accessproof.oriancy.com) (Chrome Web Store LIVE)
 - **Client-Side 2026 US Tax Modeling** — [Ledger & Law](https://ledgerandlaw.oriancy.com) · [iOS App Store](https://apps.apple.com/us/app/id6844470454)
 - **Technical Writing & Video** — [DEV.to (@oriancy)](https://dev.to/oriancy) · [YouTube (@stackblueprint-hq)](https://www.youtube.com/@stackblueprint-hq)
+- **Verified Registries & Directories** — [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard) · [Open VSX](https://open-vsx.org/namespace/oriancy) · [npm (@oriancy)](https://www.npmjs.com/org/oriancy) · [Glama MCP (4/4)](https://glama.ai/mcp/servers/oriancy) · [Apify Store (6/6)](https://apify.com/oriancy) · [Chrome Web Store](https://chromewebstore.google.com/detail/oldlknepcjfpgdcncgkldpnkiahfeinc) · [SaaSHub](https://www.saashub.com/oriancy-stackguard)
 
 ---
 
